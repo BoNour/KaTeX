@@ -216,6 +216,11 @@ const users = [
         infoLink: 'https://whiteboard.marcopontili.com/',
     },
     {
+        caption: 'Whizi',
+        image: 'https://whizi.io/whiziLogo.png',
+        infoLink: 'https://whizi.io/',
+    },
+    {
         caption: 'zzllrr Mather',
         image: 'https://github.com/zzllrr/mather/raw/master/img/logo.jpg',
         infoLink: 'https://github.com/zzllrr/mather',
